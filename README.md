@@ -1,6 +1,6 @@
 # <h1 align="center">Inventory Window Tool v1 Documentation</h1>
 <h2 align="center" dir="auto"><strong><code>Unity Asset Store System/Tool</code></strong></h2>
-<p dir="auto" align="center">This repository is strictly for the documentation of the Modular Interaction System Package version 0.1. This system will receive updates overtime to make sure it is up to date with the latest unity version</p>
+<p dir="auto" align="center">This repository is strictly for the documentation of the Inventory Window Tool Package version 0.1. This system will receive updates overtime to make sure it is up to date with the latest unity version</p>
 
 <div align="center" class="Header Image">
   <a  draggable="false" href="https://www.youtube.com/watch?v=uzDSGSeMU78&t=4s">
