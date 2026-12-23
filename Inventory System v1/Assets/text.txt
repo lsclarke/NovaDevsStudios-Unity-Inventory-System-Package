@@ -1,0 +1,1 @@
+{"actionEvents":{"m_PersistentCalls":{"m_Calls":[]}},"cancelEvents":{"m_PersistentCalls":{"m_Calls":[]}},"ID":10,"Name":"Silver Fish","category":5,"description":"","rarity":0,"quantity":12}
