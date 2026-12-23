@@ -9,7 +9,7 @@ using UnityEngine.Rendering;
 /// <summary>
 /// The Item script is the parent/base script for all items and interactable objects within the interaction system! 
 /// The interaction system is looking for gameObjects that are children of this class meaning scripts inherits from this class and not MonoBehaviour.
-///  This script also implements 
+/// This script also implements 
 /// </summary>
 public class Item : MonoBehaviour 
 {

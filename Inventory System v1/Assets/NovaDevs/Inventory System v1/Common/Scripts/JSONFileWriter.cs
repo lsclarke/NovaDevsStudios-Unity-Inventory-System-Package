@@ -6,10 +6,15 @@ using UnityEngine;
 public class JSONFileWriter : MonoBehaviour
 {
 
-    public void WriteToJSON(Item var)
+    public void WriteToJSON(Dictionary<int, Item> inventory, int key)
     {
-        String output = JsonUtility.ToJson(var);
+        foreach (var item in inventory)
+        {
+            String output = JsonUtility.ToJson(item);
 
-        File.WriteAllText(Application.dataPath + "/text.txt", output);
+            File.WriteAllText(Application.dataPath + "/text.txt", output);
+
+            Debug.Log($"{inventory[key].ID}, {inventory[key].Name}, {inventory[key].category}, {inventory[key].rarity}, {inventory[key].quantity} \n");
+        }
     }
 }
